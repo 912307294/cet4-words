@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "node-edge-tts": "^1.2.12",
+    "opencc-js": "^1.4.2"
+  }
+}

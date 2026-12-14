@@ -1,0 +1,4 @@
+{
+  "_说明": "词 -> {uk, us} 音频直链。用 scripts/p2-audio.mjs 生成音频、p2-upload.mjs 上传后，再跑 p2-merge.mjs 合并成本文件。留空时前端会自动降级到浏览器语音合成。",
+  "example": {"uk": "https://your-cdn.example.com/example_uk.mp3", "us": "https://your-cdn.example.com/example_us.mp3"}
+}

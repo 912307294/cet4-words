@@ -1,0 +1,28 @@
+# 构建产物
+cet4-words.html
+*.docx
+
+# 依赖
+node_modules/
+package-lock.json.bak
+
+# 数据中间产物（体积大，按需自己跑 scripts 生成）
+data/ecdict.csv
+data/gptwords.json
+data/enrich-map.json
+data/cmn-eng.zip
+data/migrate-map.json
+data/*.mp3
+
+# 音频直链（属于个人媒体空间，不入库）
+data/audio-map.json
+data/audio-map-us.json
+data/audio-map-uk.json
+data/audio-failures.json
+data/audio-upload-failures.json
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
